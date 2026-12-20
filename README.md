@@ -11,6 +11,10 @@ routes stay disabled in the employee service. This version runs locally. Atlas c
 workflow have been verified; hosting has not been deployed. Connection secrets
 and employee credentials are local configuration and are not included here.
 
+You can visit the Submissions Page at
+maintain.tumbleweed.health
+directory.tumbleweed.health
+
 ## Current starting point: employee login
 
 Use `.env.example` with `SERVICE_ROLE=moderator`. Configure the separate
